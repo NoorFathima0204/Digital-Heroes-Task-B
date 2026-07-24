@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #111827;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+}
+
+.section img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.card {
+  padding: 20px;
+  background: #eef2ff;
+  border-radius: 10px;
+}
+
+.card li {
+  margin: 10px 0;
+}
+
+.metrics {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.metrics table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.metrics th,
+.metrics td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: #111827;
+  color: white;
+}
+
+.footer a {
+  color: white;
+}
+
+@media (max-width: 600px) {
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .section {
+    margin: 20px;
+    padding: 20px;
+  }
+
+}
